@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Milkman Platform
 
 Full-stack monorepo containing a module-based Node.js API and a React Native (CLI) mobile app that serves sellers, buyers, and super admins.
@@ -49,3 +50,6 @@ cd app
 npm start          # Metro bundler
 npm run android    # or npm run ios
 ```
+=======
+# milkman
+>>>>>>> b80c6f28302bfb63e002df1068d8ef9d72cd7c6b
